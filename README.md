@@ -1,10 +1,16 @@
 # Codex-O-Meter
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 **A USB-powered Codex usage monitor for the ESP32 Cheap Yellow Display (CYD).**
 
 Codex-O-Meter displays remaining Codex account usage limits and their reset countdowns on a 2.8-inch ESP32-2432S028R. A Windows computer reads account rate limits through the locally authenticated Codex CLI and sends a compact JSON message over USB serial. No Wi-Fi configuration or API key on the ESP32 is required.
 
 Version: **0.6.1**. This is an independent project, not an official OpenAI product.
+
+![Codex-O-Meter running on the ESP32-2432S028R](docs/images/codex-o-meter.webp)
+
+*Photograph of the actual USB-connected device, showing the two remaining usage windows.*
 
 ## Features
 
@@ -105,4 +111,6 @@ These tests check local normalization and the demo message; they do not contact 
 - [TFT_eSPI](https://github.com/Bodmer/TFT_eSPI)
 - [ArduinoJson](https://arduinojson.org/)
 
-No license has been selected yet; publication of this source alone does not grant an open-source license.
+## License
+
+Distributed under the [MIT License](LICENSE). Copyright (c) 2026 Bruno B. Vizzotto. Third-party dependencies retain their own licenses.
